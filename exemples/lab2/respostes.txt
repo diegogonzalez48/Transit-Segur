@@ -1,0 +1,11 @@
+# oberts: separats per comes i ordenats, per exemple 22,80,443
+# cada: segons, arrodonit a 30, 45, 60 o 90
+equip =
+desti =
+cada =
+nom =
+victima =
+oberts =
+domini =
+consultes =
+usuari_ftp =

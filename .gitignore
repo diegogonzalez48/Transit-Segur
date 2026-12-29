@@ -1,0 +1,9 @@
+site/
+.venv/
+__pycache__/
+.cache/
+# Es generen: mai al repositori
+cas-*.pcap
+grup*.pcap
+*.key
+.env
