@@ -25,4 +25,11 @@ jobs:
         with:
           persist-credentials: false
       - run: sudo apt-get update -q && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -q tshark python3-scapy
-      - run: /usr/bin/python3 proves/prova.py
+      - run: |
+          tshark --version | head -1; python3 -c "import scapy; print('scapy', scapy.VERSION)"
+          ls /etc/apparmor.d | grep -iE 'shark|dumpcap|tcpdump' || true
+          for f in $(ls -d /etc/apparmor.d/*shark* 2>/dev/null); do [ -f $f ] && echo "=== $f" && cat $f; done
+          F=exemples/captures/cas1.pcap
+          for d in /tmp "$HOME" "$HOME/Documents" "$HOME/a/b/c"; do mkdir -p $d; cp $F $d/x.pcap; echo "$d: $(tshark -r $d/x.pcap 2>&1 | head -1)"; done
+          echo "canonada: $(cat $F | tshark -r - 2>&1 | head -1)"
+          ls -la $F; id; sudo dmesg | grep -i 'apparmor="DENIED"' | tail -5
