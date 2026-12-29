@@ -32,5 +32,17 @@ Les captures són **inventades** i ja són al repositori (`exemples/captures`). 
 !!! warning "Versió de Wireshark"
     El 16 de desembre de 2026 es van arreglar 17 fallades de seguretat, algunes en obrir captures: fes servir la **5.0.1**, la **4.6.11** o una de posterior. La d'Ubuntu rep els pegats pel seu costat i pot portar un altre número: `sudo apt update && sudo apt upgrade`. Un fitxer `.pcap` d'un desconegut és un fitxer perillós: obre'l en una màquina virtual.
 
+!!! danger "🔒 Ubuntu 26.04: «You don't have permission to read the file»"
+    El fitxer és teu, els permisos són bons i `tshark` no el pot llegir. No ets tu: el seu perfil d'**AppArmor** només li deixa obrir fitxers a `/tmp`. Ho vam descobrir fent les proves d'aquest curs.
+
+    **No desactivis AppArmor.** Afegeix una regla que només permeti captures teves dins de la teva carpeta:
+
+    ```bash
+    echo 'owner file rw @{HOME}/**.pcap{,ng}{,.gz},' | sudo tee /etc/apparmor.d/local/tshark
+    sudo apparmor_parser -r /etc/apparmor.d/tshark
+    ```
+
+    O treballa a `/tmp`, que s'esborra en reiniciar. Per veure què ha bloquejat: `sudo dmesg | grep DENIED`.
+
 !!! note "Llicència i autoria"
     Material docent de Diego González (curs 2026-27), amb llicència [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca). Wireshark és una marca de la Wireshark Foundation.

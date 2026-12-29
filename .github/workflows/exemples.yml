@@ -25,4 +25,7 @@ jobs:
         with:
           persist-credentials: false
       - run: sudo apt-get update -q && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -q tshark python3-scapy
+      - run: echo 'owner file rw @{HOME}/**.pcap{,ng}{,.gz},' | sudo tee /etc/apparmor.d/local/tshark
+      - run: sudo apparmor_parser -r /etc/apparmor.d/tshark
+      - run: tshark -r exemples/captures/cas1.pcap
       - run: /usr/bin/python3 proves/prova.py

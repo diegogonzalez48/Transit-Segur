@@ -23,6 +23,7 @@ def t(f, filtre, *camps):
 
 subprocess.run([sys.executable, str(C / 'genera.py'), str(T)], check=True)
 be(all((T / f.name).read_bytes() == f.read_bytes() for f in C.glob('*.pcap')), 'les captures del repositori són les que fa el generador')
+C = T            # a Ubuntu 26.04, AppArmor només deixa que tshark llegeixi a /tmp
 be(not any(t(f, 'tcp.checksum.status == 0 || _ws.malformed') for f in C.glob('*.pcap')), 'cap trama mal feta')
 be(len(t(C / 'normal.pcap', 'tcp.flags.syn == 1')) == 2 and len(t(C / 'normal.pcap', 'http')) == 2, 'normal: salutació i HTTP')
 be(t(C / 'clar-i-xifrat.pcap', 'http.authbasic', 'http.authbasic') == [['laia:primavera']], 'en clar: es llegeix la contrasenya')

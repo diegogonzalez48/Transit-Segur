@@ -43,3 +43,11 @@ sudo tcpdump -i eth0 -s 128 -w f.pcap                # només el principi de cad
 | ARP duplicat | `arp.duplicate-address-detected` |
 | DHCP fals | `dhcp.option.dhcp == 2`, comptant servidors |
 | Contrasenyes en clar | `ftp.request.command == "PASS" \|\| http.authbasic` |
+
+## Errors
+
+| Diu | Mira |
+| --- | --- |
+| `You don't have permission to read the file` | AppArmor, a Ubuntu 26.04: la regla és a la [portada](../index.md) |
+| `You don't have permission to capture` | Captura amb `sudo tcpdump` i analitza com a usuari |
+| `isn't a valid display filter` | Has fet servir la sintaxi de captura |
