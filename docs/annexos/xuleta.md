@@ -42,7 +42,7 @@ sudo tcpdump -i eth0 -s 128 -w f.pcap                # només el principi de cad
 | Túnel DNS | `dns.qry.name.len > 50` |
 | ARP duplicat | `arp.duplicate-address-detected` |
 | DHCP fals | `dhcp.option.dhcp == 2`, comptant servidors |
-| Contrasenyes en clar | `ftp.request.command == "PASS" \|\| http.authbasic` |
+| Contrasenyes en clar | `ftp.request.command == "PASS" or http.authbasic` |
 
 ## Errors
 
