@@ -5,20 +5,7 @@
 
 ## L'arbre
 
-```text
-Hi ha resposta d'ARP? ─ no ─► cable, VLAN o adreça equivocada
-   │ sí
-Hi ha resposta de DNS? ─ no ─► servidor DNS o camí fins a ell
-   │ sí
-Resposta al SYN?
-   ├─ RST ─────────► l'equip hi és; el servei NO escolta
-   ├─ res ─────────► tallafocs, equip apagat o ruta
-   └─ SYN-ACK
-        │
-Triga la resposta?  ─ sí ─► compara amb l'anada i tornada
-        │ no
-És un error del programa: mira'n el registre
-```
+[![Quatre preguntes en ordre: ARP, DNS, SYN i temps, i la causa de cada resposta](assets/images/arbre-no-va.svg){ width="800" loading=lazy }](assets/images/arbre-no-va.svg)
 
 ## RST i silenci no són el mateix
 

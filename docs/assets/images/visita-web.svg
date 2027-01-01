@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 526" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Els quatre actes d&#x27;una visita al web</title>
+<desc id="d">L&#x27;equip pregunta la MAC de la passarel·la amb ARP, l&#x27;adreça del web al DNS, fa la salutació TCP de tres passos amb el servidor web i envia la petició HTTP.</desc>
+<defs><marker id="f00695c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#00695c"/></marker><marker id="f0b57a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b57a4"/></marker><marker id="fa34700" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a34700"/></marker><marker id="f6a3d9a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6a3d9a"/></marker></defs>
+<rect x="1" y="1" width="798" height="524" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Els quatre actes d&#x27;una visita al web</text>
+<rect x="80" y="75" width="40" height="27" rx="3" fill="#0b57a4"/><rect x="84" y="79" width="32" height="19" fill="#fff"/><path d="M96 102h8v5h7v4h-22v-4h7z" fill="#0b57a4"/>
+<text x="100" y="138" font-size="15" fill="#17313a" text-anchor="middle" font-weight="700">pc</text>
+<text x="100" y="156" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">10.10.20.45</text>
+<polyline points="100,166 100,434" fill="none" stroke="#c3d0d4" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<circle cx="300" cy="92" r="27" fill="#00695c"/><g stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"><path d="M283 87h12m-5-5l5 5l-5 5M317 97h-12m5-5l-5 5l5 5"/><path d="M305 86v-11m-5 5l5-5l5 5M295 98v11m-5-5l5 5l5-5"/></g>
+<text x="300" y="138" font-size="15" fill="#17313a" text-anchor="middle" font-weight="700">Passarel·la</text>
+<text x="300" y="156" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">10.10.20.1</text>
+<polyline points="300,166 300,434" fill="none" stroke="#c3d0d4" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<rect x="478" y="70" width="44" height="13" rx="2.5" fill="#6a3d9a"/><circle cx="514" cy="76.5" r="2.4" fill="#fff"/><rect x="484" y="75.2" width="16" height="2.6" fill="#fff"/>
+<rect x="478" y="85" width="44" height="13" rx="2.5" fill="#6a3d9a"/><circle cx="514" cy="91.5" r="2.4" fill="#fff"/><rect x="484" y="90.2" width="16" height="2.6" fill="#fff"/>
+<rect x="478" y="100" width="44" height="13" rx="2.5" fill="#6a3d9a"/><circle cx="514" cy="106.5" r="2.4" fill="#fff"/><rect x="484" y="105.2" width="16" height="2.6" fill="#fff"/>
+<text x="500" y="138" font-size="15" fill="#17313a" text-anchor="middle" font-weight="700">DNS</text>
+<text x="500" y="156" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">10.10.10.10</text>
+<polyline points="500,166 500,434" fill="none" stroke="#c3d0d4" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<rect x="678" y="70" width="44" height="13" rx="2.5" fill="#a34700"/><circle cx="714" cy="76.5" r="2.4" fill="#fff"/><rect x="684" y="75.2" width="16" height="2.6" fill="#fff"/>
+<rect x="678" y="85" width="44" height="13" rx="2.5" fill="#a34700"/><circle cx="714" cy="91.5" r="2.4" fill="#fff"/><rect x="684" y="90.2" width="16" height="2.6" fill="#fff"/>
+<rect x="678" y="100" width="44" height="13" rx="2.5" fill="#a34700"/><circle cx="714" cy="106.5" r="2.4" fill="#fff"/><rect x="684" y="105.2" width="16" height="2.6" fill="#fff"/>
+<text x="700" y="138" font-size="15" fill="#17313a" text-anchor="middle" font-weight="700">web</text>
+<text x="700" y="156" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">10.10.10.11</text>
+<polyline points="700,166 700,434" fill="none" stroke="#c3d0d4" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<polyline points="104,184 296,184" fill="none" stroke="#00695c" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f00695c)"/>
+<rect x="155.0" y="171.95" width="90" height="22.099999999999998" rx="6" fill="#ffffff" stroke="#00695c" stroke-width="1.2"/>
+<text x="200.0" y="187.55" font-size="13" fill="#00695c" text-anchor="middle" font-weight="600">qui té .1?</text>
+<polyline points="296,210 104,210" fill="none" stroke="#00695c" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f00695c)"/>
+<rect x="129.0" y="197.95" width="142" height="22.099999999999998" rx="6" fill="#ffffff" stroke="#00695c" stroke-width="1.2"/>
+<text x="200.0" y="213.55" font-size="13" fill="#00695c" text-anchor="middle" font-weight="600">la té aquesta MAC</text>
+<polyline points="104,246 496,246" fill="none" stroke="#6a3d9a" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f6a3d9a)"/>
+<rect x="210.5" y="233.95" width="179" height="22.099999999999998" rx="6" fill="#ffffff" stroke="#6a3d9a" stroke-width="1.2"/>
+<text x="300.0" y="249.55" font-size="13" fill="#6a3d9a" text-anchor="middle" font-weight="600">on és web.empresa.lab?</text>
+<polyline points="496,272 104,272" fill="none" stroke="#6a3d9a" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f6a3d9a)"/>
+<rect x="251.0" y="259.95" width="98" height="22.099999999999998" rx="6" fill="#ffffff" stroke="#6a3d9a" stroke-width="1.2"/>
+<text x="300.0" y="275.55" font-size="13" fill="#6a3d9a" text-anchor="middle" font-weight="600">10.10.10.11</text>
+<polyline points="104,308 696,308" fill="none" stroke="#a34700" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#fa34700)"/>
+<rect x="381.0" y="295.95" width="38" height="22.099999999999998" rx="6" fill="#ffffff" stroke="#a34700" stroke-width="1.2"/>
+<text x="400.0" y="311.55" font-size="13" fill="#a34700" text-anchor="middle" font-weight="600">SYN</text>
+<polyline points="696,334 104,334" fill="none" stroke="#a34700" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#fa34700)"/>
+<rect x="362.5" y="321.95" width="75" height="22.099999999999998" rx="6" fill="#ffffff" stroke="#a34700" stroke-width="1.2"/>
+<text x="400.0" y="337.55" font-size="13" fill="#a34700" text-anchor="middle" font-weight="600">SYN, ACK</text>
+<polyline points="104,360 696,360" fill="none" stroke="#a34700" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#fa34700)"/>
+<rect x="381.0" y="347.95" width="38" height="22.099999999999998" rx="6" fill="#ffffff" stroke="#a34700" stroke-width="1.2"/>
+<text x="400.0" y="363.55" font-size="13" fill="#a34700" text-anchor="middle" font-weight="600">ACK</text>
+<polyline points="104,396 696,396" fill="none" stroke="#0b57a4" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f0b57a4)"/>
+<rect x="373.5" y="383.95" width="53" height="22.099999999999998" rx="6" fill="#ffffff" stroke="#0b57a4" stroke-width="1.2"/>
+<text x="400.0" y="399.55" font-size="13" fill="#0b57a4" text-anchor="middle" font-weight="600">GET /</text>
+<polyline points="696,422 104,422" fill="none" stroke="#0b57a4" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f0b57a4)"/>
+<rect x="370.0" y="409.95" width="60" height="22.099999999999998" rx="6" fill="#ffffff" stroke="#0b57a4" stroke-width="1.2"/>
+<text x="400.0" y="425.55" font-size="13" fill="#0b57a4" text-anchor="middle" font-weight="600">200 OK</text>
+<circle cx="48" cy="197" r="13" fill="#00695c"/>
+<text x="48" y="202" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<circle cx="48" cy="259" r="13" fill="#6a3d9a"/>
+<text x="48" y="264" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<circle cx="48" cy="334" r="13" fill="#a34700"/>
+<text x="48" y="339" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<circle cx="48" cy="409" r="13" fill="#0b57a4"/>
+<text x="48" y="414" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<rect x="28" y="450" width="744" height="62" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="474" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">1 · ARP: a qui dono el paquet?   2 · DNS: on viu?   3 · Salutació: hi ets?   4 · Petició: què vull</text>
+<text x="44" y="496" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Cap al DNS i el web, els paquets passen per la passarel·la: és la que té la MAC que s&#x27;ha preguntat.</text>
+</svg>

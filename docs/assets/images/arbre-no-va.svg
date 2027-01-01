@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 496" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">«No va»: fins on ha arribat?</title>
+<desc id="d">Quatre preguntes en ordre: hi ha resposta d&#x27;ARP, de DNS, què respon al SYN i quant triga. Cada no porta a una causa diferent. Si tot respon, el problema és del programa.</desc>
+<defs><marker id="f00695c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#00695c"/></marker><marker id="fa34700" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a34700"/></marker><marker id="fb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker></defs>
+<rect x="1" y="1" width="798" height="494" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">«No va»: fins on ha arribat?</text>
+<rect x="28" y="64" width="330" height="54" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.8"/>
+<circle cx="54" cy="91" r="13" fill="#00695c"/>
+<text x="54" y="96" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="78" y="88" font-size="15" fill="#00695c" text-anchor="start" font-weight="700">Hi ha resposta d&#x27;ARP?</text>
+<text x="78" y="107" font-size="13" fill="#17313a" text-anchor="start" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">Who has 10.10.20.1?</text>
+<polyline points="362,91 466,91" fill="none" stroke="#b3261e" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#fb3261e)"/>
+<text x="442" y="84" font-size="13" fill="#b3261e" text-anchor="middle" font-weight="700">no</text>
+<rect x="470" y="67" width="302" height="48" rx="8" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.6"/>
+<text x="484" y="87" font-size="14" fill="#b3261e" text-anchor="start" font-weight="700">Cable, VLAN o adreça</text>
+<text x="484" y="106" font-size="13" fill="#17313a" text-anchor="start" font-weight="400">no s&#x27;arriba ni a la passarel·la</text>
+<rect x="28" y="144" width="330" height="54" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.8"/>
+<circle cx="54" cy="171" r="13" fill="#00695c"/>
+<text x="54" y="176" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="78" y="168" font-size="15" fill="#00695c" text-anchor="start" font-weight="700">Hi ha resposta de DNS?</text>
+<text x="78" y="187" font-size="13" fill="#17313a" text-anchor="start" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">A web.empresa.lab</text>
+<polyline points="362,171 466,171" fill="none" stroke="#b3261e" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#fb3261e)"/>
+<text x="442" y="164" font-size="13" fill="#b3261e" text-anchor="middle" font-weight="700">no</text>
+<rect x="470" y="147" width="302" height="48" rx="8" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.6"/>
+<text x="484" y="167" font-size="14" fill="#b3261e" text-anchor="start" font-weight="700">Servidor DNS o el camí</text>
+<text x="484" y="186" font-size="13" fill="#17313a" text-anchor="start" font-weight="400">prova-ho amb l&#x27;adreça</text>
+<rect x="28" y="244" width="330" height="54" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.8"/>
+<circle cx="54" cy="271" r="13" fill="#00695c"/>
+<text x="54" y="276" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="78" y="268" font-size="15" fill="#00695c" text-anchor="start" font-weight="700">Què respon al SYN?</text>
+<text x="78" y="287" font-size="13" fill="#17313a" text-anchor="start" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">55027 → 80 [SYN]</text>
+<polyline points="362,271 420,271 420,241 466,241" fill="none" stroke="#a34700" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#fa34700)"/>
+<text x="442" y="234" font-size="13" fill="#a34700" text-anchor="middle" font-weight="700">RST</text>
+<rect x="470" y="217" width="302" height="48" rx="8" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="484" y="237" font-size="14" fill="#a34700" text-anchor="start" font-weight="700">L&#x27;equip hi és, el servei no</text>
+<text x="484" y="256" font-size="13" fill="#17313a" text-anchor="start" font-weight="400">ningú no escolta en aquell port</text>
+<polyline points="362,271 420,271 420,301 466,301" fill="none" stroke="#b3261e" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#fb3261e)"/>
+<text x="442" y="294" font-size="13" fill="#b3261e" text-anchor="middle" font-weight="700">res</text>
+<rect x="470" y="277" width="302" height="48" rx="8" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.6"/>
+<text x="484" y="297" font-size="14" fill="#b3261e" text-anchor="start" font-weight="700">Tallafocs, equip apagat o ruta</text>
+<text x="484" y="316" font-size="13" fill="#17313a" text-anchor="start" font-weight="400">silenci i repeticions</text>
+<rect x="28" y="344" width="330" height="54" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.8"/>
+<circle cx="54" cy="371" r="13" fill="#00695c"/>
+<text x="54" y="376" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<text x="78" y="368" font-size="15" fill="#00695c" text-anchor="start" font-weight="700">Triga?</text>
+<text x="78" y="387" font-size="13" fill="#17313a" text-anchor="start" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">compara amb l&#x27;anada i tornada</text>
+<polyline points="362,371 466,371" fill="none" stroke="#a34700" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#fa34700)"/>
+<text x="442" y="364" font-size="13" fill="#a34700" text-anchor="middle" font-weight="700">sí</text>
+<rect x="470" y="347" width="302" height="48" rx="8" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="484" y="367" font-size="14" fill="#a34700" text-anchor="start" font-weight="700">El servidor o la xarxa</text>
+<text x="484" y="386" font-size="13" fill="#17313a" text-anchor="start" font-weight="400">petició o paquets lents?</text>
+<polyline points="80,118 80,142" fill="none" stroke="#00695c" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#f00695c)"/>
+<text x="92" y="136.0" font-size="13" fill="#00695c" text-anchor="start" font-weight="700">sí</text>
+<polyline points="80,198 80,242" fill="none" stroke="#00695c" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#f00695c)"/>
+<text x="92" y="226.0" font-size="13" fill="#00695c" text-anchor="start" font-weight="700">sí</text>
+<polyline points="80,298 80,342" fill="none" stroke="#00695c" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#f00695c)"/>
+<text x="92" y="326.0" font-size="13" fill="#00695c" text-anchor="start" font-weight="700">sí</text>
+<rect x="28" y="418" width="744" height="62" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="442" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Tot respon i de pressa? És un error del programa: mira&#x27;n el registre, no la xarxa.</text>
+<text x="44" y="464" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">RST i silenci no són el mateix: el primer diu que l&#x27;equip hi és.</text>
+</svg>

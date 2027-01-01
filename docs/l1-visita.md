@@ -23,6 +23,8 @@ O obre-la amb Wireshark. Retallat:
 
 ## Els quatre actes
 
+[![ARP, DNS, salutació TCP i petició HTTP entre l'equip, la passarel·la, el DNS i el web](assets/images/visita-web.svg){ width="800" loading=lazy }](assets/images/visita-web.svg)
+
 | Línies | Què passa | Pregunta |
 | --- | --- | --- |
 | 1–2 | **ARP**: quina adreça física té la passarel·la? | A qui dono el paquet? |
